@@ -52,7 +52,6 @@ The project follows strict Go best practices, abstracting complex logic into foc
 
 ### Core Foundation
 - **`main.go`**: The entry point. Handles the lifecycle, integrates the LLM bridging, and ties dependencies together.
-- **`CLAUDE.md`**: Outlines tool constraints, file flows, and commands for LLMs contributing to the repository.
 
 ### Internal Modules (`internal/`)
 - `appdir/`: Ensures persistent user data directories are correctly provisioned across platforms.
